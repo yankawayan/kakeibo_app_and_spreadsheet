@@ -7,3 +7,8 @@
 
 以下、やりたいこと
 ４．スマホで入力　→　PC上のExcelに反映
+
+参考サイト
+・https://www.crie.co.jp/chokotech/detail/5/
+・https://elite-staff.com/iroha/cate_11/60/
+・
